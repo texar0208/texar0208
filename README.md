@@ -1,19 +1,14 @@
 ### Hi, I'm Tejaswa 👋
 
-First-year **B.Tech CSE** student building web apps, custom ERP tools, and messing around with Linux and microcontrollers.
+Computer Science student interested in full-stack development, Linux systems, automation, and hardware tinkering.
 
 ---
 
 #### 🔧 Tech Stack
 * **Languages:** Python, C, JavaScript, PHP, HTML/CSS
-* **Frameworks & Tools:** Frappe / ERPNext, Git, Linux (Bazzite), Docker / Distrobox
-* **Hardware & Tinkering:** Arduino Uno, basic circuits & sensor prototypes
-* **AI Tooling:** Gemini API, Ollama, local LLMs
-
-#### 🚀 Currently Working On
-* Customizing a local **Frappe / ERPNext** stack
-* Building campus & utility web apps with LLM APIs
-* First-year CSE coursework (C, Python, Linear Algebra)
+* **Tools & Systems:** Linux, Git, Docker, Frappe / ERPNext
+* **Hardware:** Arduino & embedded electronics
+* **AI:** LLM APIs & local model deployment
 
 ---
 
