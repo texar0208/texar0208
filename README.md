@@ -12,4 +12,4 @@ Computer Science student interested in full-stack development, Linux systems, au
 
 ---
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=texar0208&show_icons=true&theme=transparent&hide_border=true)
+![GitHub Stats](https://github-readme-stats-fast.vercel.app/api?username=texar0208&show_icons=true&theme=transparent&hide_border=true)
